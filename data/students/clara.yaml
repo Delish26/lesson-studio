@@ -1,0 +1,18 @@
+id: clara
+name: Clara
+level: B2
+age_group: teenager
+interests:
+  - literature
+  - fashion
+  - psychology
+goals:
+  - richer discussion
+  - idiomatic expression
+avoid:
+  - childish topics
+preferred_lesson_shape:
+  - story context
+  - idioms
+  - discussion
+  - final reflection

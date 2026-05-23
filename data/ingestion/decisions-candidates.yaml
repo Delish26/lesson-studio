@@ -1,0 +1,374 @@
+batch_id: decisions-candidates
+generated_at: 2026-05-23T16:32:01.893Z
+parser:
+  name: decisions-google-slides-markdown-v1
+  mode: rule_based_with_explicit_word_inference
+source:
+  path: C:\dev\lesson-studio\content\google-slides-markdown\2026 Speaking Lesson Topics- Decisions.md
+  title: "2026 Speaking Lesson Topics: Decisions"
+  source: https://docs.google.com/presentation/d/17mzoMkukoeR9mm1v_cAW30o4Pc8u7Q8lxJ5eFB1kxkM/edit?usp=drivesdk
+  google_drive_id: 17mzoMkukoeR9mm1v_cAW30o4Pc8u7Q8lxJ5eFB1kxkM
+  created: 2026-04-25T08:29:07.071Z
+  modified: 2026-04-25T12:21:47.029Z
+summary:
+  vocab_candidates: 14
+  vocab_selected_for_v1: 7
+  idiom_sets: 1
+  idiom_candidates: 5
+vocab_cards:
+  - id: decisions-vocab-check
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: cckhe
+    candidate_word: check
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to look carefully for mistakes or problems
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 19
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-assess
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: asssse
+    candidate_word: assess
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to look at something carefully before deciding what to do
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 22
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-think
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: tnkhi
+    candidate_word: think
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to use your mind to form an idea or opinion
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 32
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-consider
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: cderonsi
+    candidate_word: consider
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to look at an idea carefully before deciding
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 35
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-rank
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: rnka
+    candidate_word: rank
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to put things from least important to most important
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 47
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-prioritise
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: piseriorit
+    candidate_word: prioritise
+    approved_word: null
+    confidence: 0.96
+    selected_for_v1: true
+    definition: to decide what needs attention first
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 50
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-choose
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: csehoo
+    candidate_word: choose
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to pick one thing from different options
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 63
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-select
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: sectel
+    candidate_word: select
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to pick something carefully for a reason
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 66
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-explain
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: elainxp
+    candidate_word: explain
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to make an idea clear to another person
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 74
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-justify
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: jifyust
+    candidate_word: justify
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to give a good reason for an action or decision
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 77
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-accept
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: aeptcc
+    candidate_word: accept
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to agree to an idea, offer, or plan
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 88
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-approve
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: arovepp
+    candidate_word: approve
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to give official permission
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 91
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-refuse
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: ruseef
+    candidate_word: refuse
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: false
+    definition: to say no to something
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 99
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+  - id: decisions-vocab-reject
+    type: vocab
+    status: candidate
+    approval: pending
+    scramble: rectej
+    candidate_word: reject
+    approved_word: null
+    confidence: 0.98
+    selected_for_v1: true
+    definition: to decide against an idea, offer, or plan
+    context_sentence: ""
+    conversation_question: ""
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    source_slide: null
+    source_line: 102
+    rights_status: unknown
+    classroom_ok: true
+    distribution_ok: false
+idiom_sets:
+  - id: decisions-idiom-set
+    type: idiom_set
+    status: candidate
+    approval: pending
+    title: Decision idioms
+    source_lesson: "2026 Speaking Lesson Topics: Decisions"
+    source_series: Speaking Lesson Topics
+    word_bank:
+      - options
+      - fence
+      - light
+      - rule
+      - drawing
+    items:
+      - id: decisions-idiom-weigh-your-options
+        type: idiom
+        status: candidate
+        approval: pending
+        idiom: weigh your options
+        prompt: weigh your _____
+        missing_word: options
+        definition: think carefully about different choices
+        confidence: 0.98
+        source_lesson: "2026 Speaking Lesson Topics: Decisions"
+        source_series: Speaking Lesson Topics
+        source_slide: null
+        rights_status: unknown
+        classroom_ok: true
+        distribution_ok: false
+      - id: decisions-idiom-sit-on-the-fence
+        type: idiom
+        status: candidate
+        approval: pending
+        idiom: sit on the fence
+        prompt: sit on the _____
+        missing_word: fence
+        definition: not choose between two sides or options
+        confidence: 0.98
+        source_lesson: "2026 Speaking Lesson Topics: Decisions"
+        source_series: Speaking Lesson Topics
+        source_slide: null
+        rights_status: unknown
+        classroom_ok: true
+        distribution_ok: false
+      - id: decisions-idiom-green-light-something
+        type: idiom
+        status: candidate
+        approval: pending
+        idiom: green-light something
+        prompt: green-_____ something
+        missing_word: light
+        definition: give permission for something to start
+        confidence: 0.98
+        source_lesson: "2026 Speaking Lesson Topics: Decisions"
+        source_series: Speaking Lesson Topics
+        source_slide: null
+        rights_status: unknown
+        classroom_ok: true
+        distribution_ok: false
+      - id: decisions-idiom-rule-something-out
+        type: idiom
+        status: candidate
+        approval: pending
+        idiom: rule something out
+        prompt: _____ something out
+        missing_word: rule
+        definition: decide that an option will not be used
+        confidence: 0.98
+        source_lesson: "2026 Speaking Lesson Topics: Decisions"
+        source_series: Speaking Lesson Topics
+        source_slide: null
+        rights_status: unknown
+        classroom_ok: true
+        distribution_ok: false
+      - id: decisions-idiom-go-back-to-the-drawing-board
+        type: idiom
+        status: candidate
+        approval: pending
+        idiom: go back to the drawing board
+        prompt: go back to the _____ board
+        missing_word: drawing
+        definition: start planning again, because the first idea didn't work
+        confidence: 0.98
+        source_lesson: "2026 Speaking Lesson Topics: Decisions"
+        source_series: Speaking Lesson Topics
+        source_slide: null
+        rights_status: unknown
+        classroom_ok: true
+        distribution_ok: false

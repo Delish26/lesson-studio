@@ -1,0 +1,27 @@
+title: Decisions: Vocabulary and Idioms
+student_id: b1-adult
+topic: decisions
+usage_mode: classroom_private
+image_policy: allow_existing_images
+template: vocab_idiom_conversation
+defaults:
+  vocab_count: 7
+  idiom_count: 5
+  guided_task: false
+  teacher_blank_slides: 3
+slides:
+  - type: title
+    title: Decisions
+  - type: warmup_image_question
+    title: Warm-up
+  - type: vocab_card
+    count: 7
+  - type: idiom_gap_match
+    count: 5
+  - type: teacher_blank
+    count: 3
+  - type: match_review
+    includes:
+      - vocab
+      - idioms
+  - type: final_reflection
