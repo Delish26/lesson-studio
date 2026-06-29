@@ -39,3 +39,45 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local source material
+/source-presentations/
+
+# binary/media/archive files
+*.7z
+*.air
+*.avi
+*.cer
+*.crdownload
+*.dmg
+*.doc
+*.docx
+*.dylib
+*.epub
+*.exe
+*.gif
+*.icns
+*.ico
+*.jfif
+*.jpeg
+*.jpg
+*.key
+*.m4a
+*.mov
+*.mp3
+*.mp4
+*.pages
+*.pdf
+*.png
+*.ppt
+*.pptx
+*.rar
+*.swf
+*.tar
+*.tgz
+*.wav
+*.webp
+*.wma
+*.xls
+*.xlsx
+*.zip
